@@ -20,7 +20,7 @@
 * Redis Cache: cluster group Redis will help reduce the time of accessing database and latency. 
 * Cognito: Easy auth provider for the token based auth. 
 * Logging: using datadog, with container side agent and openTelemry will help reduce cost of the logging and easy to implement with slack and other notfiication system. Also I found it's easy to monitor mutiple microservices under the same services.   
-
+* Queue: AWS SQS FIFO queues, first-in-first-out queue is made for ticketing.
 
 
 # Overall AWS design
