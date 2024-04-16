@@ -9,5 +9,6 @@
 * Code repository: Git
 * Logging: Datadog
 * Load balancer: ALB
+* Auth: AWS Cognito
 
 # Overall AWS design
