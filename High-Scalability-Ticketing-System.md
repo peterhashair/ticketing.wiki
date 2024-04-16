@@ -25,5 +25,5 @@
 
 # Overall AWS design
 
-![Untitled-2024-03-12-1219](https://github.com/peterhashair/ticketing/assets/3783072/5240a7b9-332d-4d05-9491-48a37d92622f)
 
+![Untitled-2024-03-12-1219](https://github.com/peterhashair/ticketing/assets/3783072/b2be9f4d-4cc8-4c2b-ab94-739db1832e8c)
