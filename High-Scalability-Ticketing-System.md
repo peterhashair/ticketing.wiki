@@ -11,4 +11,16 @@
 * Load balancer: ALB
 * Auth: AWS Cognito
 
+# Infrastructure Components
+
+* Application Load Balancer (ALB): There are two kind of load balancer in AWS, ALB and NLB. ALB is HTTP level load balancer consider it's cost is lower than NLB proxy based, and it helps scaling the app server horizontally and highly concurrent in mutiple zone. 
+* ECS: Allows you to easily run and manage containers at scale in a highly available and secure environment.You can deploy and manage Docker containers on a cluster of EC2 instances or by utilizing AWS Fargate, a serverless compute engine for containers.
+* CDN: Now the CDN not just for content delievery, you can use it as WAF to filer unessary traffic. 
+* AWS RDS: fully managed database service provided by Amazon Web Services. It simplifies the setup, operation, and scaling of relational databases PostgreSQL
+* Redis Cache: cluster group Redis will help reduce the time of accessing database and latency. 
+* Cognito: Easy auth provider for the token based auth. 
+* Logging: using datadog, with container side agent and openTelemry will help reduce cost of the logging and easy to implement with slack and other notfiication system. Also I found it's easy to monitor mutiple microservices under the same services.   
+
+
+
 # Overall AWS design
